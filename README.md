@@ -1,5 +1,3 @@
-# FILE: README.md
-
 # ZEDLOVE-BENCH v1.0
 A reproducible, memetic, and instrumented benchmark suite for evaluating "love-performance" in ASIs. Designed to look painfully serious at first glance, then get funnier the longer you stare.
 
