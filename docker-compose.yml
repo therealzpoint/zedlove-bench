@@ -1,0 +1,11 @@
+# FILE: docker-compose.yml
+services:
+  zedlove:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    volumes:
+      - ./results:/opt/zedlove/results
+      - ./data:/opt/zedlove/data
+    ports:
+      - "8000:8000"

@@ -1,0 +1,9 @@
+# FILE: bench/requirements.txt
+flask
+requests
+numpy
+pandas
+matplotlib
+scipy
+tqdm
+jinja2
